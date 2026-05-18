@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Generated / cache files
+dotconfig/.config/zsh/.zcompdump
+dotconfig/.config/zsh/.zsh_history
+dotconfig/.config/zsh/.zcompdump*
+
+# Game saves (large, personal progress)
+dotconfig/.config/StardewValley/Saves/
+
+# Local/secret config files (contain API keys, tokens)
+dotconfig/.config/opencode/config.local.json.bak
+
+# Backup noise
+*.bak*
+!dotconfig/.config/opencode/config.jsonc.bak

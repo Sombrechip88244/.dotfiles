@@ -1,0 +1,66 @@
+config-version = 1
+
+after-startup-command = ["exec-and-forget pkill borders; ~/.config/borders/bordersrc"]
+
+enable-normalization-flatten-containers = true
+enable-normalization-opposite-orientation-for-nested-containers = true
+
+default-root-container-layout = 'tiles'
+default-root-container-orientation = 'auto'
+key-mapping.preset = 'qwerty'
+
+[gaps]
+inner.horizontal = 0
+inner.vertical = 0
+outer.left = 0
+outer.bottom = 0
+outer.top = 0
+outer.right = 0
+
+[mode.main.binding]
+alt-down = "focus down"
+alt-up = "focus up"
+alt-left = "focus left"
+alt-right = "focus right"
+
+shift-alt-down = "swap down"
+shift-alt-up = "swap up"
+shift-alt-left = "swap left"
+shift-alt-right = "swap right"
+
+alt-t = "layout floating tiling"
+alt-f = "fullscreen"
+
+alt-enter = "exec-and-forget open -na Ghostty"
+alt-b = "exec-and-forget open -na Safari"
+alt-e = "exec-and-forget open -na Finder"
+alt-a = "exec-and-forget open -na Ghostty --args -e yazi"
+alt-d = "exec-and-forget open -na Ghostty --args -e ssh debian"
+alt-v = "exec-and-forget open -na Ghostty --args -e nvim"
+alt-m = "exec-and-forget open -na Ghostty --args -e btop"
+alt-i = "exec-and-forget open -na Ghostty --args -e opencode"
+
+alt-1 = "workspace 1"
+alt-2 = "workspace 2"
+alt-3 = "workspace 3"
+alt-4 = "workspace 4"
+alt-5 = "workspace 5"
+alt-6 = "workspace 6"
+alt-7 = "workspace 7"
+alt-8 = "workspace 8"
+alt-9 = "workspace 9"
+
+shift-alt-1 = "move-node-to-workspace 1"
+shift-alt-2 = "move-node-to-workspace 2"
+shift-alt-3 = "move-node-to-workspace 3"
+shift-alt-4 = "move-node-to-workspace 4"
+shift-alt-5 = "move-node-to-workspace 5"
+shift-alt-6 = "move-node-to-workspace 6"
+shift-alt-7 = "move-node-to-workspace 7"
+shift-alt-8 = "move-node-to-workspace 8"
+shift-alt-9 = "move-node-to-workspace 9"
+
+alt-w = "exec-and-forget osascript -e 'tell application \"System Events\" to keystroke \"q\" using command down'"
+
+[mode.service.binding]
+backspace = "mode main"
